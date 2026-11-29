@@ -1,4 +1,4 @@
-## Pong Game in Unity
+# Pong Game in Unity
 
 This is my first pong game made in Unity with C#. Implements Unity's particle system, post processing, and various other features!
 
